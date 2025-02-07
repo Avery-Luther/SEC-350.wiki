@@ -21,3 +21,5 @@ The `protocols` command is used to change routing protocol settings and assign s
 `save` will allow the running configuration to persist on a restart.
 ## Exit
 Much like the Bash command, running `exit` will take you out of configuration mode.
+# Logging
+To enable logging of authentication events run `set system syslog host IPOFLOGSERVER facility authpriv level info`.
