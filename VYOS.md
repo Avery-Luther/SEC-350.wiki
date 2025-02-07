@@ -6,7 +6,7 @@ VYOS is an open source router OS that uses a shell that is very similar to Cisco
 The `set` command is used for changing settings within the running configuration. 
 ### Interfaces
 The `interfaces` option will, as it implies, change interface settings. For my environment all of the interfaces are over ethernet so I will use `set interfaces ethernet ethx` to change my configurations. To apply a static IP use `set interfaces ethernet ethx address IP/MASK`. If needed, DHCP can be applied by removing the previous address line, then running the same command using `dhcp` instead of an IP.
-To set a description or note on each interface run `set interfaces ethernet ethx descriptoin DESCRIPTION`. In my environment this is used to delineate between the LAN, DMZ, and WAN.
+To set a description or note on each interface run `set interfaces ethernet ethx description DESCRIPTION`. In my environment this is used to delineate between the LAN, DMZ, and WAN.
 ### System
 `system` will change common system settings. Running `set system host-name HOSTNAME` will change the host-name of the router. To change the DNS server run `set system name-server IP`. 
 ### Protocols
