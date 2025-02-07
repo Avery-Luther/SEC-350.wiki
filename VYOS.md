@@ -21,5 +21,13 @@ The `protocols` command is used to change routing protocol settings and assign s
 `save` will allow the running configuration to persist on a restart.
 ## Exit
 Much like the Bash command, running `exit` will take you out of configuration mode.
-# Logging
+# Common Tasks
+## Setting IP Addresses
+`set interfaces ethernet ethx address IPADDRESS`
+## Default Route
+`set protocols static route 0.0.0.0/0 next-hop IPADDRESS`
+## NAT
+![{4004D535-1715-475F-9400-3768F27B1CBD}](https://github.com/user-attachments/assets/2dcd0905-1898-4091-ae41-e5ad26942b59)
+
+## Logging
 To enable logging of authentication events run `set system syslog host IPOFLOGSERVER facility authpriv level info`.
