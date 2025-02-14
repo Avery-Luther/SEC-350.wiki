@@ -5,3 +5,4 @@ Labs:
 New Things:
 * [[VYOS]]
 * [[syslog]]
+* [[Wazuh]]
