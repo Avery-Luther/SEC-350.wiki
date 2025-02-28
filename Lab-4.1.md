@@ -2,4 +2,5 @@ In this lab I delved into building out my firewalls to keep all of my network tr
 Configuring the Vyos firewalls was pretty straight forward. After firewall zones and blocks are created and assigned appropriately, rules are added to each block for specific ports and addresses on their respective interfaces. Details are found in [[Vyos|Vyos#Firewall Configuration]]<br><br>
 One challenge that I faced in this lab was user error. I often would forget to save committed changes, resulting in loss of progress. Usually I wait to save committed changes until I know they work, but if I neglect to do so, then revert future changes with a restart, I would end up going too far back. I had to redo a couple of configurations resulting in time loss. <br><br>
 Relevant Pages:<br>
-[[Vyos]]
+[[Vyos]] <br>
+[[Firewall Configuration Export|https://github.com/Avery-Luther/SEC-350/blob/main/fw01.config.week4.txt]]
