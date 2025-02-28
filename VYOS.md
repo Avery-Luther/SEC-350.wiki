@@ -34,3 +34,49 @@ Much like the Bash command, running `exit` will take you out of configuration mo
 `set system host-name HOSTNAME`
 ## Logging
 To enable logging of authentication events run `set system syslog host IPOFLOGSERVER facility authpriv level info`.
+## Enabling RIP
+```
+Set protocols rip interface ethx
+set protocols rip network 172.16.50.0/29
+```
+## Updating Vyos
+```
+add system image latest
+```
+## Exporting Configurations
+```
+show configuration commands \| grep -v "syslog global\\|ntp\\|login\\|console\\|config\\|hw-id\\|loopback\\|conntrack" > FILENAME.txt
+```
+# Firewall Configuration
+## Zone Policy
+Setting up a firewall zone starts with naming and assining interfaces.
+```
+set zone-policy zone NAME interface ethx
+```
+Once a firewall is created, add it to a zone with
+```
+set zone-policy zone ZONENAME from ZONENAME firewall name FIREWALLNAME
+```
+
+## Firewalls
+To create a firewall, start configuring it or stop at the firewall name. A first good config on all firewalls is defaulting to drop all connections unless otherwise specified.
+```
+set firewall name FIREWALLNAME default-action drop
+```
+
+After the firewall is created, rules can be assigned. Here is an example configuration with:
+
+```
+set firewall name FIREWALLNAME rule ## action accept
+set firewall name FIREWALLNAME rule ## description "description"
+... destination address 192.168.1.50
+... destination port 80,443
+... source address 192.168.2.0/24
+... protocol tcp
+```
+Often times, like between a LAN and a WAN, you might want connections that have been established in one direction to be accepted back through the other way.
+```
+set firewall name WAN-to-LAN rule 1 action accept
+set firewall name WAN-to-LAN rule 1 state established enable
+```
+
