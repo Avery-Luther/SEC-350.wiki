@@ -1,7 +1,8 @@
-Welcome to my SEC-350 Tech-Journal!
+Welcome to my SEC-350 Tech-Journal!<br>
 Labs:
-* [[Lab 2.2]] <br>
+* [[Lab 2.2]] 
 * [[Lab 4.1]]
+* [[Lab 6.1]]
 
 New Things:
 * [[VYOS]]
