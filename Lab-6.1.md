@@ -2,3 +2,6 @@ In this lab I deployed a jump server for my DMZ. This jump server is for accessi
 Before anything, I had to enable port forwarding on my firewall to allow ssh traffic into my jump server. I detailed that process in [[my vyos entry. | vyos##Port Forwarding]]<br>
 In order to turn log01 into a jump server, I first disabled the rsyslog service and closed to associated local firewall rules. I then added a new user named avery-jump. From there I then created an RSA SSH key pair as seen in [[SSH with RSA]] and copied it over with `ssh-copy-id -i keys/jump-avery avery-jump@172.16.50.4` once the key was copied over, the password for avery-jump could be removed with `passwd -d avery-jump`. <br>
 Once I could sign into jump from outside of the network, I needed to add a Wazuh agent to the box to keep track of security logs. To do this I first went through the web portal to generate a link and command for the package and installation for a CentOS7 client. I then downloaded the package on mgmt first so that I could avoid further firewall adjustment, then SCPed the file over to jump. I could then install the package with yum and the parameters that the web portal provided.
+
+Other Relevant Documentation:
+[[Netplan]]
