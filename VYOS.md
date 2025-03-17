@@ -30,6 +30,10 @@ Much like the Bash command, running `exit` will take you out of configuration mo
 ![{4004D535-1715-475F-9400-3768F27B1CBD}](https://github.com/user-attachments/assets/2dcd0905-1898-4091-ae41-e5ad26942b59)
 ## DNS Forwarding
 ![{C06829A6-73A9-4703-BB92-0438C01E4B3E}](https://github.com/user-attachments/assets/25ca94e0-315a-46e2-b1e3-155a021ca971)
+## Port Forwarding
+Example port forwards:<br>
+![image](https://github.com/user-attachments/assets/d8b8c572-ac21-4ec7-b31e-c164bab2e4f5)
+
 ## Hostname
 `set system host-name HOSTNAME`
 ## Logging
@@ -79,4 +83,4 @@ Often times, like between a LAN and a WAN, you might want connections that have 
 set firewall name WAN-to-LAN rule 1 action accept
 set firewall name WAN-to-LAN rule 1 state established enable
 ```
-
+#
